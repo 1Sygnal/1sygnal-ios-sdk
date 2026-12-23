@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'OneSygnalSDK'
-  s.version          = '1.0.11'
+  s.version          = '1.0.12'
   s.summary          = '1Sygnal native iOS survey SDK.'
   s.homepage         = 'https://1sygnal.app'
   s.license          = { :type => 'MIT' }
@@ -13,5 +13,7 @@ Pod::Spec.new do |s|
   s.vendored_frameworks = 'OneSygnalSDK.xcframework'
 
   # GRDB is statically linked into the XCFramework during the archive build (see
-  # scripts/build-xcframework.sh) — a consumer no longer needs to resolve it separately.
+  # scripts/build-xcframework.sh) — a consumer no longer needs to resolve it separately. It is
+  # built under the private module name OneSygnalGRDB (see Package.swift), so it doesn't clash
+  # with a GRDB the consumer app links itself.
 end

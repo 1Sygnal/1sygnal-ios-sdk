@@ -12,7 +12,7 @@ Native iOS SDK for 1Sygnal in-product surveys.
 ### Swift Package Manager
 
 ```swift
-.package(url: "https://github.com/1Sygnal/1sygnal-ios-sdk.git", from: "1.0.11")
+.package(url: "https://github.com/1Sygnal/1sygnal-ios-sdk.git", from: "1.0.12")
 ```
 
 ### CocoaPods
@@ -21,10 +21,13 @@ Native iOS SDK for 1Sygnal in-product surveys.
 podspec directly rather than using a bare version constraint:
 
 ```ruby
-pod 'OneSygnalSDK', :podspec => 'https://raw.githubusercontent.com/1Sygnal/1sygnal-ios-sdk/1.0.11/OneSygnalSDK.podspec'
+pod 'OneSygnalSDK', :podspec => 'https://raw.githubusercontent.com/1Sygnal/1sygnal-ios-sdk/1.0.12/OneSygnalSDK.podspec'
 ```
 
-GRDB.swift is statically linked into the XCFramework — no separate dependency needed.
+GRDB.swift is statically linked into the XCFramework under a private module name — no separate
+dependency needed, and it doesn't conflict with a GRDB your app uses itself (any version). If you
+saw `Class _TtC4GRDB… is implemented in both …` in the console on 1.0.11 or earlier, update to
+1.0.12 or later.
 
 ## Setup
 

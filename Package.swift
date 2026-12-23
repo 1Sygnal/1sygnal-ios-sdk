@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OneSygnalSDK",
-            url: "https://repo.1sygnal.app/ios/1.0.11/1Sygnal.zip",
-            checksum: "8f6137c3286aa77146a479ef50a6c726cddb1afe2fdde9c4d72a304486c5425d"
+            url: "https://repo.1sygnal.app/ios/1.0.12/1Sygnal.zip",
+            checksum: "f44e99265f38202b81c12eee3068d16c13650fb7508f6f5459b7184d066919b6"
         )
     ]
 )
